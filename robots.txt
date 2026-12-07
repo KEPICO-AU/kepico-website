@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kepico.com.au/sitemap.xml

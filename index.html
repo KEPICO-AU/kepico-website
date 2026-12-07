@@ -5,13 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <title>KEPICO PTY LTD</title>
+    <link rel="canonical" href="https://kepico.com.au/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="KEPICO PTY LTD" />
     <meta property="og:title" content="KEPICO PTY LTD" />
-    <meta property="og:description" content="KEPICO PTY LTD is an independent consultancy in Melbourne, Australia. Consulting and custom software development for enterprise workplace management platforms." />
+    <meta property="og:description" content="KEPICO PTY LTD is an independent consultancy in Melbourne, Australia. Consulting and custom software development where quality is the focus. Workplace management is the specialty." />
     <meta property="og:url" content="https://kepico.com.au/" />
     <meta property="og:image" content="https://kepico.com.au/og-image.png" />
     <meta property="og:image:type" content="image/png" />
@@ -19,252 +20,8 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="KEPICO logo" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="description" content="KEPICO PTY LTD is an independent consultancy in Melbourne, Australia. Consulting and custom software development for enterprise workplace management platforms." />
-    <style>
-      :root {
-        --margin: #ede7de;
-        --col: #fcfaf6;
-        --ink: #1e1a17;
-        --muted: #645b53;
-        --line: #ddd5ca;
-        --accent: #b23a1e;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --margin: #100d0b;
-          --col: #1a1512;
-          --ink: #f0eae3;
-          --muted: #a89e94;
-          --line: #2e2621;
-          --accent: #f28c68;
-        }
-      }
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        -webkit-text-size-adjust: 100%;
-      }
-      body {
-        margin: 0;
-        background: var(--margin);
-        color: var(--ink);
-        font-family:
-          ui-sans-serif,
-          system-ui,
-          -apple-system,
-          "Segoe UI",
-          Roboto,
-          "Helvetica Neue",
-          Arial,
-          sans-serif;
-        font-size: 17px;
-        line-height: 1.6;
-        min-height: 100vh;
-        display: flex;
-        justify-content: center;
-      }
-      .page {
-        width: 100%;
-        max-width: 760px;
-        background: var(--col);
-        border-left: 1px solid var(--line);
-        border-right: 1px solid var(--line);
-        border-top: 4px solid var(--accent);
-        padding: 40px clamp(24px, 6vw, 40px) 32px;
-        display: flex;
-        flex-direction: column;
-        gap: 48px;
-      }
-      .mark {
-        display: flex;
-        align-items: baseline;
-        gap: 12px;
-      }
-      h1 {
-        margin: 0;
-        font-size: 20px;
-        font-weight: 600;
-        letter-spacing: 0.24em;
-      }
-      .mark span {
-        font-size: 12px;
-        letter-spacing: 0.16em;
-        color: var(--muted);
-        white-space: nowrap;
-      }
-      .mark h1 {
-        flex: 0 1 460px;
-        min-width: 0;
-      }
-      .logo {
-        display: block;
-        width: 100%;
-        max-width: 300px;
-        height: auto;  cursor: pointer;
-        -webkit-tap-highlight-color: transparent;
-      }
-      .logo-ink {
-        fill: var(--ink);
-      }
-      .logo-accent {
-        fill: var(--accent);
-      }
-      .logo-ink-s {
-        fill: var(--ink);
-        stroke: var(--ink);
-      }
-      .logo-accent-s {
-        fill: var(--accent);
-        stroke: var(--accent);
-      }
-      /* logo animation: transform only */
-      .logo { overflow: visible; }
-      .logo.play .k-hammer { animation: k-hammer-a var(--dur) linear 1, k-hammer-b var(--hdur) linear var(--hdelay) 1 forwards; }
-      .logo.play .k-s1 { animation: k-s1 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.play .k-s2 { animation: k-s2 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.play .k-s3 { animation: k-s3 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.play .k-s4 { animation: k-s4 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.sp .k-s1 { animation: k-s1 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.sp .k-s2 { animation: k-s2 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.sp .k-s3 { animation: k-s3 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.sp .k-s4 { animation: k-s4 var(--sdur) ease-in-out var(--sdelay) 1; }
-      .logo.play .k-dotjump { animation: k-dotjump var(--dur) linear 1; }
-      .logo.play .k-dotspin { animation: k-dotspin var(--dur) linear 1; }
-      @media (prefers-reduced-motion: reduce) {
-        .logo.play .k-hammer, .logo.play .k-s1, .logo.play .k-s2, .logo.play .k-s3,
-        .logo.play .k-s4, .logo.play .k-dotjump, .logo.play .k-dotspin,
-        .logo.sp .k-s1, .logo.sp .k-s2, .logo.sp .k-s3, .logo.sp .k-s4 { animation: none; }
-      }
-      @keyframes k-hammer-a {
-        0% { transform: translate(18.44px,44.85px) rotate(calc(0 * -1deg)) translate(-18.44px,-44.85px); animation-timing-function: cubic-bezier(.2,.7,.3,1); }
-        26% { transform: translate(18.44px,44.85px) rotate(calc(var(--lift) * -1deg)) translate(-18.44px,-44.85px); animation-timing-function: linear; }
-        32% { transform: translate(18.44px,44.85px) rotate(calc(var(--lift) * -1deg)) translate(-18.44px,-44.85px); animation-timing-function: cubic-bezier(.55,0,.9,.55); }
-        42% { transform: translate(18.44px,44.85px) rotate(calc(0 * -1deg)) translate(-18.44px,-44.85px); animation-timing-function: cubic-bezier(.2,.6,.4,1); }
-        50%, 100% { transform: translate(18.44px,44.85px) rotate(calc(var(--bounce) * -1deg)) translate(-18.44px,-44.85px); }
-      }
-      @keyframes k-hammer-b {
-        0% { transform: translate(18.44px,44.85px) rotate(calc(var(--bounce) * -1deg)) translate(-18.44px,-44.85px); animation-timing-function: cubic-bezier(.5,0,.7,1); }
-        100% { transform: translate(18.44px,44.85px) rotate(calc(0 * -1deg)) translate(-18.44px,-44.85px); }
-      }
-      @keyframes k-s1 {
-        0%, 100% { transform:translate(0,0); }
-        15% { transform:translate(calc(var(--jit) * 0.8px),calc(var(--jit) * -1px)); }
-        32% { transform:translate(calc(var(--jit) * -1px),calc(var(--jit) * 0.6px)); }
-        50% { transform:translate(calc(var(--jit) * 0.7px),calc(var(--jit) * 0.9px)); }
-        68% { transform:translate(calc(var(--jit) * -0.9px),calc(var(--jit) * -0.3px)); }
-        84% { transform:translate(calc(var(--jit) * 0.4px),calc(var(--jit) * -0.7px)); }
-      }
-      @keyframes k-s2 {
-        0%, 100% { transform:translate(0,0); }
-        15% { transform:translate(calc(var(--jit) * -1px),calc(var(--jit) * 0.7px)); }
-        32% { transform:translate(calc(var(--jit) * 0.9px),calc(var(--jit) * -0.8px)); }
-        50% { transform:translate(calc(var(--jit) * -0.6px),calc(var(--jit) * -0.9px)); }
-        68% { transform:translate(calc(var(--jit) * 0.8px),calc(var(--jit) * 0.5px)); }
-        84% { transform:translate(calc(var(--jit) * -0.3px),calc(var(--jit) * 0.8px)); }
-      }
-      @keyframes k-s3 {
-        0%, 100% { transform:translate(0,0); }
-        15% { transform:translate(calc(var(--jit) * 0.6px),calc(var(--jit) * 0.9px)); }
-        32% { transform:translate(calc(var(--jit) * -0.9px),calc(var(--jit) * -0.7px)); }
-        50% { transform:translate(calc(var(--jit) * 1px),calc(var(--jit) * 0.3px)); }
-        68% { transform:translate(calc(var(--jit) * -0.7px),calc(var(--jit) * 0.7px)); }
-        84% { transform:translate(calc(var(--jit) * 0.5px),calc(var(--jit) * -0.6px)); }
-      }
-      @keyframes k-s4 {
-        0%, 100% { transform:translate(0,0); }
-        15% { transform:translate(calc(var(--jit) * -0.7px),calc(var(--jit) * -1px)); }
-        32% { transform:translate(calc(var(--jit) * 1px),calc(var(--jit) * 0.5px)); }
-        50% { transform:translate(calc(var(--jit) * -0.8px),calc(var(--jit) * 0.8px)); }
-        68% { transform:translate(calc(var(--jit) * 0.6px),calc(var(--jit) * -0.8px)); }
-        84% { transform:translate(calc(var(--jit) * -0.5px),calc(var(--jit) * 0.3px)); }
-      }
-      @keyframes k-dotjump {
-        0%, 42% { transform: translateY(0); animation-timing-function: cubic-bezier(.15,.7,.35,1); }
-        62% { transform: translateY(calc(var(--jump) * -1px)); animation-timing-function: cubic-bezier(.55,0,.9,.45); }
-        86%, 100% { transform: translateY(0); }
-      }
-      @keyframes k-dotspin {
-        0%, 42% { transform: translate(409.04px,25.125px) rotate(0deg) translate(-409.04px,-25.125px); animation-timing-function: ease-in-out; }
-        86%, 100% { transform: translate(409.04px,25.125px) rotate(calc(var(--turns) * -90deg)) translate(-409.04px,-25.125px); }
-      }
-      main {
-        display: flex;
-        flex-direction: column;
-        gap: 44px;
-      }
-      .lead {
-        margin: 0;
-        font-size: clamp(28px, 5vw, 42px);
-        line-height: 1.22;
-        letter-spacing: -0.01em;
-        text-wrap: balance;
-      }
-      section {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-      }
-      h2 {
-        margin: 0;
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
-        color: var(--accent);
-      }
-      h2::before {
-        content: "";
-        width: 28px;
-        height: 2px;
-        background: var(--accent);
-      }
-      ul {
-        margin: 0;
-        padding: 0;
-        list-style: none;
-        border-bottom: 1px solid var(--line);
-      }
-      li {
-        padding: 10px 0;
-        border-top: 1px solid var(--line);
-      }
-      p {
-        margin: 0;
-      }
-      .about {
-        max-width: 34em;
-        text-wrap: pretty;
-      }
-      .mail {
-        font-size: 20px;
-      }
-      a {
-        color: var(--accent);
-        text-decoration: none;
-      }
-      a:hover {
-        text-decoration: underline;
-        text-underline-offset: 4px;
-      }
-      a:focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: 4px;
-      }
-      footer {
-        border-top: 1px solid var(--line);
-        padding-top: 24px;
-        display: flex;
-        flex-direction: column;
-        gap: 4px;
-        font-size: 13px;
-        line-height: 1.5;
-        color: var(--muted);
-      }
-    </style>
+    <meta name="description" content="KEPICO PTY LTD is an independent consultancy in Melbourne, Australia. Consulting and custom software development where quality is the focus. Workplace management is the specialty." />
+    <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <div class="page">
@@ -309,26 +66,29 @@
               </g>
               <g class="k-dotjump"><polygon points="409.04,16 418.16,25.12 409.04,34.25 399.91,25.12" class="logo-accent k-dotspin"/></g>
               <rect x="402.59" y="39.25" width="12.9" height="48.75" class="logo-ink k-w k-i"/>
-              <rect id="k-line" class="logo-accent" x="1.27" y="112" width="589.47" height="8"/>
-            </svg>
+                          </svg>
           </h1>
         </div>
+        <nav aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/services/">Services</a><a href="/approach/">How we work</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
       </header>
       <main>
-        <p class="lead">Independent consulting and custom software development for enterprise workplace management platforms.</p>
+        <p class="lead">Consulting and custom software<span class="sub">Quality is the focus. Workplace management is the specialty.</span></p>
         <section aria-labelledby="services">
           <h2 id="services">Services</h2>
           <ul>
             <li>Archibus and WebCentral implementation and customization</li>
             <li>Technical consulting and hands on project delivery</li>
+            <li>Technical lead in larger development teams</li>
             <li>Integration and authentication for enterprise systems</li>
             <li>Specification driven software built with AI agents</li>
           </ul>
+          <p class="more"><a href="/services/">More about the services</a></p>
         </section>
         <section aria-labelledby="about">
           <h2 id="about">About</h2>
-          <p class="about">KEPICO PTY LTD is an independent consultancy based in Melbourne, Australia. It is run by Frederik Keppens, who has worked with Archibus and WebCentral for more than 20 years. His background is in architectural engineering. Work is done directly for clients and through partner firms in Australia, New Zealand and Europe.</p>
+          <p class="about">KEPICO PTY LTD is an independent consultancy based in Melbourne, Australia. It is run by Frederik Keppens, who has worked with Archibus and WebCentral for more than 20 years. His background is in architectural engineering. Work is done directly for clients and through partner firms in Australia, New Zealand and Europe. He works well inside a team and often acts as technical lead in larger development teams.</p>
           <p class="about">He thinks of himself as a digital mason, building virtual cathedrals from foundation to spire. First stone by stone, now with power tools and a team of AI agents he trained himself.</p>
+          <p class="more"><a href="/about/">More about KEPICO</a> and <a href="/approach/">how we work</a></p>
         </section>
         <section aria-labelledby="contact">
           <h2 id="contact">Contact</h2>
@@ -339,7 +99,10 @@
       </main>
       <footer>
         <span>KEPICO PTY LTD, ABN 43 677 742 899, Brighton East VIC 3187, Australia</span>
-        <span>Copyright 2026 KEPICO PTY LTD</span>
+        <div class="frow">
+          <span>Copyright 2026 KEPICO PTY LTD</span>
+          <span class="flinks"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="mailto:info@kepico.com.au">info@kepico.com.au</a></span>
+        </div>
       </footer>
     </div>
     <script>
@@ -502,15 +265,6 @@
               anim(p.el, sampled(function (tau) { return { transform: "translate(" + p.d(t0 + tau).toFixed(2) + "px,0px)" }; }, Tmax - t0, 16),
                    (Tmax - t0) * k, { delay: t0 * k });
             });
-
-            var line = svg.querySelector("#k-line");                 /* the underline stretches with the O */
-            if (line) {
-              var lb = line.getBBox(), oP = pieces[0];
-              pieces.forEach(function (p) { if (p.x1 > oP.x1) oP = p; });
-              anim(line, sampled(function (tau) {
-                return { transform: "translate(" + lb.x + "px,0px) scale(" + ((lb.width + oP.d(t0 + tau)) / lb.width).toFixed(4) + ",1) translate(-" + lb.x + "px,0px)" };
-              }, Tmax - t0, 16), (Tmax - t0) * k, { delay: t0 * k });
-            }
 
             /* sparks: little diamonds that shoot off and sizzle out */
             var OP = [[0, 1], [0.35, 1], [0.5, 0.35], [0.58, 0.95], [0.75, 0.25], [0.88, 0.6], [1, 0]];
