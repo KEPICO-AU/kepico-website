@@ -1,3 +1,4 @@
+# I, for one, welcome our robot overlords
 User-agent: *
 Allow: /
 Sitemap: https://kepico.com.au/sitemap.xml
